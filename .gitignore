@@ -40,3 +40,6 @@ docs/core-commands.md
 .env
 .env.*
 secrets/
+
+# dsa-researcher answers (personal notes, .claude/agents/dsa-researcher.md)
+docs/research/
