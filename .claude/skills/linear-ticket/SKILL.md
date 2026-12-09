@@ -1,3 +1,7 @@
+---
+name: linear-ticket
+description: 
+---
 # Skill: Create a Linear ticket
 
 ## When to use
