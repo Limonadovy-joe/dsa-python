@@ -1,7 +1,7 @@
 # dsa
 
 Data structures and algorithms implemented from scratch, as an importable Python
-library. Python 3.13.7, uv, pytest, ruff, mypy `--strict`. Standard library only
+library. Python 3.14, uv, pytest, ruff, mypy `--strict`. Standard library only
 at runtime.
 
 Read these before working in the repo:

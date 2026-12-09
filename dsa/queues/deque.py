@@ -16,15 +16,18 @@ Classes:
     Deque           Context that delegates to whichever ``DequeStorage`` it receives.
 """
 
-from collections.abc import Callable, Iterator
-from typing import Protocol, cast
+from typing import TYPE_CHECKING, Protocol, cast
 
-from dsa.linked_lists import DoublyLinkedList, DoublyLinkedListNode
 from utils.comparator.comparator import (
     Comparator,
     ComparatorFunc,
     EqualityComparator,
 )
+
+if TYPE_CHECKING:
+    from collections.abc import Callable, Iterator
+
+    from dsa.linked_lists import DoublyLinkedList, DoublyLinkedListNode
 
 
 class DequeStorage[T](Protocol):

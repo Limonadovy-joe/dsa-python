@@ -67,7 +67,7 @@ uv run ruff format . && uv run ruff check . && uv run mypy && uv run pytest
   the linter (pycodestyle, pyflakes, isort, bugbear, pyupgrade, pydocstyle,
   pylint, annotation and pathlib rules). Configured in `[tool.ruff]`.
 - **mypy 2.3** in `strict` mode over `dsa/` and `tests/`, pinned to
-  `python_version = "3.13"`. Configured in `[tool.mypy]`.
+  `python_version = "3.14"`. Configured in `[tool.mypy]`.
 - **prek 0.5** (a drop-in for pre-commit) runs `.pre-commit-config.yaml`:
   ruff check, ruff format and mypy on **pre-commit**; unit then integration
   tests on **pre-push**. Every hook is `uv run --locked`, so it uses the
