@@ -16,10 +16,12 @@ Classes:
     Queue            Context that delegates to whichever ``QueueStorage`` it receives.
 """
 
-from collections.abc import Callable
-from typing import Protocol
+from typing import TYPE_CHECKING, Protocol
 
-from dsa.linked_lists.linked_list import LinkedList
+if TYPE_CHECKING:
+    from collections.abc import Callable
+
+    from dsa.linked_lists.linked_list import LinkedList
 
 
 class QueueStorage[T](Protocol):
