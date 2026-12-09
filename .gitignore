@@ -32,6 +32,9 @@ docs/core-commands.md
 docs/herdr-pycharm-ide-plan.md
 docs/herdr-architecture.md
 
+# personal local environment notes
+docs/environment.md
+
 # implementer <-> reviewer handoff notes (docs/agent-handoff.md)
 .handoff/
 
