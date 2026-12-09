@@ -29,6 +29,8 @@ img.png
 docs/herdr-workflow.md
 docs/dev-workflow.md
 docs/core-commands.md
+docs/herdr-pycharm-ide-plan.md
+docs/herdr-architecture.md
 
 # implementer <-> reviewer handoff notes (docs/agent-handoff.md)
 .handoff/
@@ -40,3 +42,16 @@ docs/core-commands.md
 .env
 .env.*
 secrets/
+
+# Infisical (retired 2026-11-19; kept ignored as a guard) + worktree config list
+.infisical.yaml
+.infisical.json
+docs/infisical/
+.worktreeinclude
+
+# Agent Vault migration docs + settings (docs/agent-vault/README.md)
+docs/agent-vault/
+.agent-vault.env
+
+# Claude Code-managed worktrees (claude --worktree)
+.claude/worktrees/
