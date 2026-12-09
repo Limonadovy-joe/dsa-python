@@ -291,7 +291,10 @@ EOF
 
 ### 11. Wrap up
 
-- **Never move to Done** — leave in In Progress. Only the human moves issues to Done.
+- Once the PR is open, move the issue to `In Review` (state ID in
+  `.linear/config.md`). If the PR step was skipped or failed, leave it in
+  In Progress and say why in the report.
+- **Never move to Done.** Only the human moves issues to Done, after merging.
 - Post a short report:
 
 ```
@@ -304,6 +307,7 @@ Gate       passed
 Pulled     <N> commits (<conflicts resolved: N files | no conflicts>)
 Pushed     <N> commits to <remote>/<branch>
 PR         <url>
+Linear     In Review
 Left out   <path> — <why>
 ```
 
