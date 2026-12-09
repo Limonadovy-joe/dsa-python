@@ -48,7 +48,10 @@ file for IDs.
   Definition of Done checklist is ticked. Both: `docs/definition-of-done.md`.
 - `agent-ready` means the spec is clear enough for an agent to implement.
 - `needs-human` means the issue requires human judgment (proofs, design, writing voice).
-- When an agent finishes work, it moves the issue to In Progress (no In Review state yet).
+- Status flow: Backlog → Todo → In Progress (agent starts work) → In Review
+  (agent opened the PR) → Done (human, after merging).
+- Saved Linear views and how to use them: `docs/linear-views.md`. They are
+  created by `scripts/linear_setup.py`.
 - `/linear-work` orchestrates code changes: `dsa-implementer` writes, `dsa-reviewer`
   reviews, messages pass through `.handoff/DSA-<n>/` (gitignored) until
   `VERDICT: approve`. Contract: `docs/agent-handoff.md`.
