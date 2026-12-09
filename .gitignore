@@ -55,3 +55,7 @@ docs/agent-vault/
 
 # Claude Code-managed worktrees (claude --worktree)
 .claude/worktrees/
+
+# dsa-researcher answers (personal notes, .claude/agents/dsa-researcher.md)
+docs/research/
+
